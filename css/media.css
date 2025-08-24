@@ -1,0 +1,15 @@
+@media (min-width: 992px){
+  .nav-item .nav-link::before{
+    background-color: #fff;}
+  nav{
+    background-color: #000;
+  }
+  .color-white{
+    color: #fff;
+    --bs-emphasis-color-rgb:#fff;
+    --bs-link-hover-color-rgb:#fff;
+  }
+  .navbar-nav .nav-link.active,.navbar-nav .nav-link{
+    color: #fff;
+  }
+}
